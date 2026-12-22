@@ -1,0 +1,11 @@
+numpy
+pandas>=2.2,<3
+scikit-learn
+torch
+pyspark
+pyarrow>=18
+fastapi
+uvicorn
+httpx
+pytest
+joblib
